@@ -223,7 +223,7 @@ For a full list of publications, please visit my [Google Scholar](https://schola
 <div id="teaching" class="anchor-offset"></div>
 <h2>Teaching</h2>
 
-- **Lab Teaching Assistant**, *SC2008 / CE3005: Computer Networks*, Nanyang Technological University, 2026.
+- **Lab Teaching Assistant**, *SC2008: Computer Networks*, Nanyang Technological University, 2026.
 
 - **Lecture Teaching Assistant**, *Analysis and Design of Algorithms*, Dalian University of Technology, 2022.
 
