@@ -49,11 +49,57 @@ I received my B.Eng. in Network Engineering from Dalian University of Technology
 <div id="publications" class="anchor-offset"></div>
 <h2>Selected Publications</h2>
 
+<style>
+.publication-title.with-project {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .32em .65em;
+  margin-bottom: .13em;
+}
+.publication-title a.butterfly-project {
+  display: inline-flex;
+  align-items: center;
+  gap: .42em;
+  padding: .3em .76em;
+  min-height: 28px;
+  border: 1px solid #b3d6e4;
+  border-radius: 999px;
+  background: #edf7fb;
+  color: #1c607c;
+  font-size: .82em;
+  line-height: 1.3;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.publication-title a.butterfly-project:hover,
+.publication-title a.butterfly-project:focus-visible {
+  background: #245f79;
+  border-color: #245f79;
+  color: white;
+  text-decoration: none;
+}
+.publication-title a.butterfly-project:focus-visible {
+  outline: 2px solid #245f79;
+  outline-offset: 3px;
+}
+@media (max-width: 768px) {
+  .publication-title a.butterfly-project { min-height: 36px; font-size: .9em; }
+}
+</style>
+
 <ul class="publication-list">
   <li class="publication-item">
     <div class="publication-heading">
       <span class="publication-badge">MobiCom '26</span>
-      <span class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3795866.3844464" target="_blank" rel="noopener noreferrer">When Butterfly Meets Photoacoustic Effect</a> (Oral)</span>
+      <span class="publication-title with-project">
+        <span><a href="https://dl.acm.org/doi/10.1145/3795866.3844464" target="_blank" rel="noopener noreferrer">When Butterfly Meets Photoacoustic Effect</a> (Oral)</span>
+        <a class="butterfly-project" href="/butterfly/" target="_blank" rel="noopener noreferrer" aria-label="Project &amp; Audio for When Butterfly Meets Photoacoustic Effect">
+          <svg width="11" height="12" viewBox="0 0 11 12" fill="currentColor" aria-hidden="true"><path d="M1 1.3a.8.8 0 0 1 1.2-.7l8 4.7a.8.8 0 0 1 0 1.4l-8 4.7a.8.8 0 0 1-1.2-.7z"/></svg>
+          Project &amp; Audio
+        </a>
+      </span>
     </div>
     <div class="publication-authors"><strong>Lupeng Zhang</strong>, Minhao Cui, Qing Wang, Jie Xiong.</div>
     <div class="publication-venue">ACM Conference on Mobile Computing and Networking, 2026.</div>
