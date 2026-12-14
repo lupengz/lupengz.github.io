@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f8ff">
+  <meta name="description" content="Hear a natural butterfly wing play music. Explore the ACM MobiCom 2026 paper, teaser, and 12 recordings from the butterfly photoacoustic demo.">
+  <meta property="og:title" content="When Butterfly Meets Photoacoustic Effect">
+  <meta property="og:description" content="An ordinary LED makes a butterfly wing sing. Pick a track and listen to the original experiment recordings.">
+  <meta property="og:image" content="https://lupengz.github.io/butterfly/paper_figure1.webp">
+  <link rel="canonical" href="https://lupengz.github.io/butterfly/">
+  <meta property="og:url" content="https://lupengz.github.io/butterfly/">
+  <title>When Butterfly Meets Photoacoustic Effect · MobiCom 2026</title>
+  <link rel="icon" href="blue_morpho_v21.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="player.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="wordmark" href="#top"><img src="blue_morpho_v21.webp" width="34" height="24" alt="">Butterfly Effect</a>
+      <nav aria-label="Main navigation">
+        <a href="#listen">Listen</a>
+        <a href="#video">Video</a>
+        <a href="#research">Research</a>
+        <a class="paper-link" href="https://doi.org/10.1145/3795866.3844464">Paper ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">ACM MobiCom 2026</p>
+          <h1>When Butterfly Meets <span>Photoacoustic Effect</span></h1>
+          <p class="lead">An ordinary LED makes a butterfly wing sing.</p>
+          <p class="authors"><a href="https://lupengz.github.io/">Lupeng Zhang</a><sup>1</sup><span>Minhao Cui<sup>2</sup></span><span>Qing Wang<sup>3</sup></span><span>Jie Xiong<sup>1</sup></span></p>
+          <p class="affiliations"><sup>1</sup> Nanyang Technological University <br><sup>2</sup> Seoul National University &nbsp; <sup>3</sup> Delft University of Technology</p>
+          <div class="actions">
+            <a class="button primary" href="#listen">▶ &nbsp; Listen to the butterfly</a>
+            <a class="button secondary" href="#video">Watch the teaser</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <div class="orbit" aria-hidden="true"></div>
+          <img src="blue_morpho_v21.webp" width="1000" height="714" alt="A blue morpho butterfly with its wings spread">
+          <figcaption><span></span> BLUE MORPHO</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="listen" class="wrap section">
+      <div id="player-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" id="listen-kicker">12 recordings from the demo</p>
+            <h2 id="listen-title">The Butterfly Jukebox</h2>
+            <p id="listen-intro">Pick a song to hear the sound produced by a butterfly wing.</p>
+          </div>
+          <div class="locale">
+            <label for="language" id="language-label">Player language</label>
+            <select id="language">
+              <option value="en">English</option><option value="zh">简体中文</option>
+              <option value="ja">日本語</option><option value="ko">한국어</option>
+              <option value="fr">Français</option><option value="de">Deutsch</option>
+              <option value="hi">हिन्दी</option><option value="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+        <div class="jukebox">
+          <div class="now">
+            <div class="audio-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="track-status" role="status" aria-live="polite">
+              <p class="eyebrow" id="current-label">Select a song</p>
+              <p id="current-title">Choose from the list below</p>
+            </div>
+            <audio id="audio" controls preload="none" aria-label="Butterfly recording"></audio>
+          </div>
+          <p id="audio-error" role="alert" hidden></p>
+          <ol id="tracks" class="tracks" aria-labelledby="listen-title"></ol>
+          <noscript><p>Enable JavaScript to use the jukebox, or <a href="01.mp3">play Jingle Bells</a>.</p></noscript>
+        </div>
+        <p class="audio-note" id="listen-note">Recorded from a wing illuminated by a modulated LED. Playback levels have been adjusted for easier listening.</p>
+      </div>
+    </section>
+    <section id="video" class="video-section">
+      <div class="wrap section video-grid">
+        <div>
+          <p class="eyebrow">MobiCom teaser</p>
+          <h2>From light to sound</h2>
+          <p>See what happens when an LED shines on a butterfly wing, and how the same setup can play audio and sense motion.</p>
+          <a class="inline-link" href="https://www.youtube.com/watch?v=t0nWzXtiTPM">Watch on YouTube ↗</a>
+        </div>
+        <video id="teaser" controls playsinline preload="none" poster="teaser-poster.webp" aria-label="Butterfly Effect research teaser">
+          <source src="teaser.mp4" type="video/mp4">
+          <track src="teaser-en.vtt" kind="captions" srclang="en" label="English">
+          <a href="https://www.youtube.com/watch?v=t0nWzXtiTPM">Watch the video on YouTube</a>.
+        </video>
+      </div>
+    </section>
+    <section id="research" class="wrap section research">
+      <div class="research-grid">
+        <div>
+          <p class="eyebrow">About the paper</p>
+          <h2>How a butterfly wing turns light into sound</h2>
+          <p>We found that natural butterfly wings can produce strong photoacoustic sound when illuminated by an ordinary LED. The wing’s microscopic structures help it absorb light. As the light changes, the thin, lightweight wing heats up, cools down, and vibrates.</p>
+          <p>We developed and experimentally validated a model of this energy conversion. Using off-the-shelf LEDs and naturally deceased butterfly specimens, our prototype exceeded 70 dB in our test setup. We demonstrated both sound playback and ultrasonic sensing.</p>
+          <div class="actions">
+            <a class="button primary" href="https://doi.org/10.1145/3795866.3844464">Read the paper ↗</a>
+            <a class="inline-link" href="https://doi.org/10.1145/3795866.3848471">Demo paper ↗</a>
+          </div>
+        </div>
+        <figure>
+          <img src="paper_figure1.webp" width="1000" height="630" loading="lazy" alt="Paper figure showing LED light reaching a butterfly wing, which emits sound. The inset shows light trapped by the wing microstructure.">
+          <figcaption>Figure 1 from the paper. A modulated LED drives a passive butterfly tag.</figcaption>
+        </figure>
+      </div>
+      <div class="citation">
+        <div><h3>Cite this work</h3><p id="citation-text">Lupeng Zhang, Minhao Cui, Qing Wang, and Jie Xiong. 2026. When Butterfly Meets Photoacoustic Effect. In Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking (MobiCom ’26). ACM. https://doi.org/10.1145/3795866.3844464</p></div>
+        <button id="copy" type="button" class="button secondary">Copy citation</button>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="wordmark" href="#top">Butterfly Effect</a><span>ACM MobiCom 2026</span><a href="https://lupengz.github.io/">Lupeng Zhang ↗</a></div></footer>
+</body>
+</html>
